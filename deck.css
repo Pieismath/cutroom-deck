@@ -189,14 +189,6 @@ h1, h2, h3 { font-family: 'Funnel Display', Arial, sans-serif; font-weight: 600;
 .outs { display: flex; flex-direction: column; gap: 20px; }
 .outs .node { width: 300px; padding: 24px 32px; }
 
-/* Stack */
-.lcol2 { width: 560px; }
-.lcol2 .small { margin-top: 28px; font-size: 28px; }
-.reasons { width: 1040px; display: flex; flex-direction: column; gap: 36px; }
-.reason { display: flex; gap: 40px; align-items: flex-start; border-top: 2px solid #E3DBD0; padding-top: 32px; }
-.rnum { font-family: 'Funnel Display', Arial, sans-serif; font-size: 76px; font-weight: 600; line-height: 1; color: #D4472C; width: 60px; }
-.rtext { font-size: 32px; line-height: 1.45; color: #211A16; width: 900px; }
-
 /* Design choices */
 .vcol { width: 720px; }
 .shot { box-sizing: border-box; width: 816px; padding: 28px; background: #FAF6F0; border: 2px solid #E3DBD0; border-radius: 40px; box-shadow: 0 24px 64px rgba(33,26,22,.12); }
